@@ -1,0 +1,48 @@
+@page
+@model BookingModel
+@{
+    ViewData["Title"] = "Записаться";
+}
+
+<section class="page-header">
+    <h1>Записаться</h1>
+</section>
+
+<section class="page-content">
+    @if (Model.Submitted)
+    {
+        <p class="success-message">Спасибо, @Model.Name! Мы свяжемся с вами для подтверждения записи.</p>
+    }
+    else
+    {
+        <p>Оставьте заявку, и мы свяжемся с вами для подтверждения записи.</p>
+
+        <form class="booking-form" method="post">
+            <label>
+                Ваше имя
+                <input type="text" name="Name" required>
+            </label>
+
+            <label>
+                Телефон
+                <input type="tel" name="Phone" required>
+            </label>
+
+            <label>
+                Услуга
+                <select name="Service">
+                    <option>Маникюр</option>
+                    <option>Уход за лицом</option>
+                    <option>Уход за волосами</option>
+                </select>
+            </label>
+
+            <label>
+                Дата
+                <input type="date" name="Date" required>
+            </label>
+
+            <button type="submit" class="main-button">Отправить</button>
+        </form>
+    }
+</section>

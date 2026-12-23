@@ -1,0 +1,47 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Главная";
+}
+
+<section class="hero">
+    <div class="hero-text">
+        <h1>Твоя красота —<br>наша забота</h1>
+        <p>Профессиональный уход, уютная атмосфера
+           и внимание к каждой детали.</p>
+        <a href="/Booking" class="main-button">Записаться</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="/images/hero.jpg" alt="Интерьер салона красоты">
+    </div>
+</section>
+
+<section class="services-preview">
+    <h2>Наши услуги</h2>
+
+    <div class="service-list">
+        <div class="service-card">
+            <img src="/images/manicure.jpg" alt="Маникюр">
+            <h3>Маникюр</h3>
+            <p>от 1 500 ₽</p>
+        </div>
+
+        <div class="service-card">
+            <img src="/images/facecare.jpg" alt="Уход за лицом">
+            <h3>Уход за лицом</h3>
+            <p>от 2 000 ₽</p>
+        </div>
+
+        <div class="service-card">
+            <img src="/images/haircare.jpg" alt="Уход за волосами">
+            <h3>Уход за волосами</h3>
+            <p>от 1 800 ₽</p>
+        </div>
+    </div>
+
+    <div class="why-us">
+        <strong>Почему выбирают нас?</strong>
+        <span>Опытные мастера · Современные процедуры · Уютная атмосфера</span>
+    </div>
+</section>

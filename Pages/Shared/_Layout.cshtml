@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Beauty Studio</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/BeautyStudio.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="site-header">
+        <a href="/" class="logo">
+            <span class="logo-heart">♡</span> Beauty Studio
+        </a>
+        <nav class="site-nav">
+            <a href="/">Главная</a>
+            <a href="/Services">Услуги</a>
+            <a href="/About">О нас</a>
+            <a href="/Contacts">Контакты</a>
+            <a href="/Booking" class="nav-button">Записаться</a>
+        </nav>
+    </header>
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <footer class="site-footer">
+        <span>Beauty Studio</span>
+        <span>Контакты · © 2026</span>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
